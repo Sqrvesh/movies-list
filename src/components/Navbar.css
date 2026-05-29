@@ -1,0 +1,29 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    color: rgb(87, 87, 214);
+    background-color: black;
+    height: 50px;
+    padding: 0px 10px;
+}
+
+.title {
+    font-size: 18px;
+    flex: 1;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.nav-button {
+    margin-right: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    padding: 5px 10px;
+    font-weight: bold;
+    text-decoration: none;
+    color: rgb(87, 87, 214);
+}
+
+.nav-button:hover {
+    background-color: rgba(238, 229, 229, 0.144);
+}
